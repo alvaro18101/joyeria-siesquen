@@ -44,7 +44,7 @@ const ProductPage: React.FC<ProductPageProps> = ({ id }) => {
                         {product.name}
                     </p>
                     <div className="prices-container mb-4">
-                        { (product.offer_price != null) ? (
+                        { product.offer_price ? (
                             <div>
                                 <p className=" text-gold-1 font-semibold">Precio de oferta: S/ <span className="text-2xl">{product.offer_price}</span></p>
                                 <p className="text-[#333] line-through">Precio regular: S/ {product.price.toFixed(2)}</p>

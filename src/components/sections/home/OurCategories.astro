@@ -1,5 +1,9 @@
 ---
 import OurCategoriesCard from "@/components/cards/OurCategoriesCard.astro"
+import products from "@/data/products.json";
+
+const countPieces = (category: string) =>
+    `${products.filter(p => p.category === category).length} piezas`;
 ---
 
 <section id="our-categories">
@@ -12,7 +16,7 @@ import OurCategoriesCard from "@/components/cards/OurCategoriesCard.astro"
                     icon = "gem"
                     category = "Anillos"
                     description = "Diseños clásicos y contemporáneos"
-                    detail = "10 piezas"
+                    detail = {countPieces("Anillos")}
                 />
             </div>
             <div class="w-full">
@@ -20,7 +24,7 @@ import OurCategoriesCard from "@/components/cards/OurCategoriesCard.astro"
                     icon = "phi"
                     category = "Collares"
                     description = "Elegancia alrededor de tu cuello"
-                    detail = "4 piezas"
+                    detail = {countPieces("Collares")}
                 />
             </div>
             <div class="w-full">
@@ -28,7 +32,7 @@ import OurCategoriesCard from "@/components/cards/OurCategoriesCard.astro"
                     icon = "ear"
                     category = "Pendientes"
                     description = "Luminosos y sofisticados"
-                    detail = "8 piezas"
+                    detail = {countPieces("Pendientes")}
                 />
             </div>
             <div class="w-full">
@@ -36,7 +40,7 @@ import OurCategoriesCard from "@/components/cards/OurCategoriesCard.astro"
                     icon = "loader-circle"
                     category = "Pulseras"
                     description = "Para combinar con tu elegancia"
-                    detail = "10 piezas"
+                    detail = {countPieces("Pulseras")}
                 />
             </div>
         </div>

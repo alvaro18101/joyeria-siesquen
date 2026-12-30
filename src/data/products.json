@@ -1031,12 +1031,12 @@
         "image":"\/products\/80.jpg",
         "name":"Collar Inicial L Minimal",
         "price":99.0,
-        "offer_price":"",
+        "offer_price":null,
         "category":"Collares",
-        "subcategory":"",
+        "subcategory":null,
         "description":"Lleva contigo tu inicial o la de esa persona especial con este elegante y sutil collar. Un diseño clásico y atemporal ideal para lucir todos los días.",
         "material":"Plata de ley 925",
-        "stock":"",
+        "stock":null,
         "date":"2026-08-21"
     },
     {
@@ -1044,12 +1044,12 @@
         "image":"\/products\/81.jpg",
         "name":"Collar Destellos de Amor Infinito",
         "price":129.0,
-        "offer_price":"",
+        "offer_price":null,
         "category":"Collares",
-        "subcategory":"",
+        "subcategory":null,
         "description":"Elegante collar que combina una delicada cadena con eslabones en forma de corazones y dos aros entrelazados, simbolizando la unión eterna. Un diseño moderno y romántico ideal para cualquier ocasión.",
         "material":"Plata de ley 925",
-        "stock":"",
+        "stock":null,
         "date":"2026-08-21"
     },
     {
@@ -1057,12 +1057,12 @@
         "image":"\/products\/82.jpg",
         "name":"Pulsera Torsal Áurea de Oro Laminado",
         "price":129.0,
-        "offer_price":"",
+        "offer_price":null,
         "category":"Pulseras",
-        "subcategory":"",
+        "subcategory":null,
         "description":"Elegante pulsera con diseño de cordón trenzado que aporta un brillo clásico y sofisticado a tu muñeca. Perfecta para usar sola o en capas.",
         "material":"Oro laminado de 14K (Gold Filled)",
-        "stock":"",
+        "stock":null,
         "date":"2026-08-21"
     },
     {
@@ -1070,12 +1070,12 @@
         "image":"\/products\/83.jpg",
         "name":"Pulsera Delicate Gold 14K",
         "price":129.0,
-        "offer_price":"",
+        "offer_price":null,
         "category":"Pulseras",
-        "subcategory":"",
+        "subcategory":null,
         "description":"Una pieza sutil y elegante de diseño minimalista, caracterizada por una fina combinación de esferas y pequeños barriles brillantes que capturan la luz a cada movimiento.",
         "material":"Oro laminado de 14K (Gold Filled)",
-        "stock":"",
+        "stock":null,
         "date":"2026-08-21"
     },
     {
@@ -1083,12 +1083,12 @@
         "image":"\/products\/84.jpg",
         "name":"Anillo Ajustable Corazón de la Vida",
         "price":89.0,
-        "offer_price":"",
+        "offer_price":null,
         "category":"Anillos",
-        "subcategory":"",
+        "subcategory":null,
         "description":"Elegante anillo con diseño de espiral que destaca un delicado sello floral. En su centro, un corazón cobija el árbol de la vida con detalles envejecidos que resaltan su belleza única.",
         "material":"Plata de ley 925",
-        "stock":"",
+        "stock":null,
         "date":"2026-08-21"
     },
     {
@@ -1096,12 +1096,12 @@
         "image":"\/products\/85.jpg",
         "name":"Anillo Místico de Turmalina Negra",
         "price":115.0,
-        "offer_price":"",
+        "offer_price":null,
         "category":"Anillos",
-        "subcategory":"",
+        "subcategory":null,
         "description":"Elegante anillo con banda texturizada de diseño trenzado que destaca una imponente piedra de turmalina negra natural. Una pieza perfecta que combina sofisticación, carácter y protección para tu día a día.",
         "material":"Plata de ley 925",
-        "stock":"",
+        "stock":null,
         "date":"2026-08-21"
     }
 ]
