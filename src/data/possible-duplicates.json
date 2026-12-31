@@ -1,0 +1,187 @@
+[
+    {
+        "description": "Pulsera con cristal rosa y dije de ballena",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 20, "name": "Pulsera Brisa Marina con Cristal Rosa", "category": "Pulseras", "price": 79, "material": "Plata de ley 925 y cristal facetado" },
+            { "id": 33, "name": "Pulsera Océano Rosa", "category": "Pulseras", "price": 89, "material": "Plata de Ley 925 y cristal" },
+            { "id": 68, "name": "Pulsera Brisa Marina en Plata y Cristal Rosa", "category": "Pulseras", "price": 85, "material": "Plata de ley 925 y cristal facetado" },
+            { "id": 71, "name": "Pulsera Encanto Marino Rosa", "category": "Pulseras", "price": 79, "material": "Plata de ley 925 y cristal" }
+        ]
+    },
+    {
+        "description": "Pulsera con cristal negro y dije de estrella",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 15, "name": "Pulsera Astral Cristal Negro", "category": "Pulseras", "price": 65, "material": "Plata de ley 925 y cristal" },
+            { "id": 16, "name": "Pulsera Constelación Nocturna", "category": "Pulseras", "price": 65, "material": "Plata de ley 925 y cristal facetado" },
+            { "id": 23, "name": "Pulsera Stella Noir", "category": "Pulseras", "price": 79, "material": "Plata de Ley 925 y Cristal Facetado" },
+            { "id": 62, "name": "Pulsera en Plata Estela Nocturna", "category": "Pulseras", "price": 65, "material": "Plata de ley 925 y cristal facetado" }
+        ]
+    },
+    {
+        "description": "Pulsera de esferas con dije de corazón",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio"],
+        "products": [
+            { "id": 18, "name": "Pulsera Dulce Corazón", "category": "Pulseras", "price": 65, "material": "Plata de ley 925" },
+            { "id": 21, "name": "Pulsera Brisa de Plata con Detalle de Corazón", "category": "Pulseras", "price": 69, "material": "Plata de ley 925" },
+            { "id": 63, "name": "Pulsera Esferas y Corazón Texturizado", "category": "Pulseras", "price": 89, "material": "Plata de ley 925" },
+            { "id": 70, "name": "Pulsera Delicate Heart en Plata", "category": "Pulseras", "price": 69, "material": "Plata de ley 925" }
+        ]
+    },
+    {
+        "description": "Cadena con medallitas colgantes",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["categoría", "precio"],
+        "products": [
+            { "id": 26, "name": "Collar Destellos de Plata", "category": "Collares", "price": 120, "material": "Plata de Ley 925" },
+            { "id": 38, "name": "Pulsera Brillo Estelar", "category": "Pulseras", "price": 115, "material": "Plata de Ley 925" },
+            { "id": 74, "name": "Pulsera Brillo Estelar en Plata", "category": "Pulseras", "price": 110, "material": "Plata de ley 925" },
+            { "id": 75, "name": "Pulsera de Plata Destellos de Luna", "category": "Pulseras", "price": 119, "material": "Plata de ley 925" }
+        ]
+    },
+    {
+        "description": "Cadena de esferas con dije de flor",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["categoría", "precio"],
+        "products": [
+            { "id": 14, "name": "Collar Choker Brisa de Plata", "category": "Collares", "price": 89, "material": "Plata de ley 925" },
+            { "id": 17, "name": "Collar Gargantilla Rocío de Plata", "category": "Collares", "price": 89, "material": "Plata de ley 925" },
+            { "id": 24, "name": "Pulsera Veneciana Brillo Floral", "category": "Pulseras", "price": 85, "material": "Plata de ley 925" },
+            { "id": 60, "name": "Pulsera Delicadeza Floral en Plata", "category": "Pulseras", "price": 69, "material": "Plata de ley 925" },
+            { "id": 64, "name": "Gargantilla Minimalista de Plata Esferas y Brillo", "category": "Collares", "price": 89, "material": "Plata de ley 925" }
+        ]
+    },
+    {
+        "description": "Pulsera con cristales violeta y corazones",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 13, "name": "Pulsera Destellos de Amor Violeta", "category": "Pulseras", "price": 79, "material": "Plata de ley 925 y cristales facetados" },
+            { "id": 72, "name": "Pulsera Amore Violet", "category": "Pulseras", "price": 119, "material": "Plata de ley 925 y cuentas de cristal" }
+        ]
+    },
+    {
+        "description": "Pulsera fina con dije de delfín",
+        "similarity": "media",
+        "verified": false,
+        "differences": ["precio"],
+        "products": [
+            { "id": 36, "name": "Pulsera de Plata Destellos Elegantes", "category": "Pulseras", "price": 99, "material": "Plata de Ley 925" },
+            { "id": 73, "name": "Pulsera Brisa Marina con Dije de Delfín", "category": "Pulseras", "price": 89, "material": "Plata de ley 925" }
+        ]
+    },
+    {
+        "description": "Collar con llave de corazón",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio"],
+        "products": [
+            { "id": 19, "name": "Collar Gargantilla Llave de mi Corazón", "category": "Collares", "price": 95, "material": "Plata de ley 925" },
+            { "id": 65, "name": "Collar Corazón de Llave Secreta", "category": "Collares", "price": 89, "material": "Plata de ley 925" }
+        ]
+    },
+    {
+        "description": "Collar de perlas",
+        "similarity": "media",
+        "verified": false,
+        "differences": ["material"],
+        "products": [
+            { "id": 27, "name": "Collar de Perlas de Río Vitalia", "category": "Collares", "price": 149, "material": "Plata 950 y perlas cultivadas de agua dulce" },
+            { "id": 28, "name": "Collar de Perlas Cultivadas 'Elegancia Clásica'", "category": "Collares", "price": 149, "material": "Perlas de agua dulce y broche de plata" }
+        ]
+    },
+    {
+        "description": "Pendientes racimo de perlas",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 11, "name": "Pendientes Rocío de Perlas", "category": "Pendientes", "price": 149, "material": "Plata de ley 925 y perlas de río cultivadas" },
+            { "id": 12, "name": "Pendientes Cascada de Perlas de Río", "category": "Pendientes", "price": 120, "material": "Plata de ley 925 y perlas cultivadas de río" },
+            { "id": 25, "name": "Pendientes Cascada de Perlas de Río", "category": "Pendientes", "price": 149, "material": "Plata de ley 925 y perlas cultivadas" },
+            { "id": 66, "name": "Pendientes Racimo de Perlas Naturales", "category": "Pendientes", "price": 145, "material": "Plata de ley 925 y perlas cultivadas" }
+        ]
+    },
+    {
+        "description": "Pendientes colgantes con cristal rojo",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 39, "name": "Pendientes Colgantes Destello Carmín", "category": "Pendientes", "price": 65, "material": "Plata de Ley 925 y cristal" },
+            { "id": 46, "name": "Pendientes Colgantes Brillo Carmín", "category": "Pendientes", "price": 59, "material": "Plata de ley 925" }
+        ]
+    },
+    {
+        "description": "Pendientes punto de luz transparentes",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 41, "name": "Pendientes Stud Brillo Eterno", "category": "Pendientes", "price": 79, "material": "Plata de Ley 925" },
+            { "id": 55, "name": "Pendientes Punto de Luz Eterno", "category": "Pendientes", "price": 69, "material": "Plata de ley 925 y Circonita" }
+        ]
+    },
+    {
+        "description": "Pendientes ovalados transparentes",
+        "similarity": "media",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 51, "name": "Pendientes Destello Oval", "category": "Pendientes", "price": 69, "material": "Plata de ley 925 y Circona" },
+            { "id": 53, "name": "Pendientes Ovalados Destello", "category": "Pendientes", "price": 59, "material": "Plata de ley 925 y Circonita" }
+        ]
+    },
+    {
+        "description": "Pendientes rojos hexagonales",
+        "similarity": "media",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 42, "name": "Pendientes Carmín Hexagonal", "category": "Pendientes", "price": 59, "material": "Plata de Ley 925 y Circonía roja" },
+            { "id": 52, "name": "Pendientes Hexágono Carmesí", "category": "Pendientes", "price": 59, "material": "Plata de ley 925 y circonita" },
+            { "id": 67, "name": "Pendientes Hechizo de Rubí", "category": "Pendientes", "price": 69, "material": "Plata de ley 925" }
+        ]
+    },
+    {
+        "description": "Pendientes rojos redondos",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["material"],
+        "products": [
+            { "id": 54, "name": "Pendientes Punto de Luz Carmesí", "category": "Pendientes", "price": 65, "material": "Plata de ley 925" },
+            { "id": 56, "name": "Pendientes Punto de Luz Carmesí", "category": "Pendientes", "price": 65, "material": "Plata de ley 925 con circonita roja" },
+            { "id": 59, "name": "Pendientes Destello Carmesí", "category": "Pendientes", "price": 65, "material": "Plata de ley 925 y circonio rojo" }
+        ]
+    },
+    {
+        "description": "Dije Señor de los Milagros",
+        "similarity": "media",
+        "verified": false,
+        "differences": ["precio", "material"],
+        "products": [
+            { "id": 32, "name": "Medalla Señor de los Milagros Devoción", "category": "Collares", "price": 95, "material": "Plata de Ley 950" },
+            { "id": 37, "name": "Dije Señor de los Milagros en Plata Ley 925", "category": "Collares", "price": 129, "material": "Plata de Ley 925" }
+        ]
+    },
+    {
+        "description": "Anillo con cruz",
+        "similarity": "alta",
+        "verified": false,
+        "differences": ["material"],
+        "products": [
+            { "id": 61, "name": "Anillo de Plata Cruz Mística", "category": "Anillos", "price": 149, "material": "Plata de ley 925" },
+            { "id": 69, "name": "Anillo de Plata Cruz de Malta", "category": "Anillos", "price": 149, "material": "Plata de ley 950" }
+        ]
+    }
+]

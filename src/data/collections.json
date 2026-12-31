@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Colección Perlas",
+        "slug": "pearls",
+        "description": "La elegancia clásica de las perlas cultivadas en collares, pendientes y pulseras.",
+        "image": "/products/27.jpg",
+        "featured": true,
+        "products": [27, 11, 12, 25, 28, 29, 66, 10]
+    },
+    {
+        "name": "Colección Corazones",
+        "slug": "hearts",
+        "description": "Joyas con forma de corazón para regalar, o regalarte, un detalle lleno de cariño.",
+        "image": "/products/40.jpg",
+        "featured": true,
+        "products": [40, 35, 44, 18, 43, 47, 19, 21, 65, 70, 63, 77, 84]
+    },
+    {
+        "name": "Colección Fe y Devoción",
+        "slug": "faith",
+        "description": "Medallas, cruces y anillos de plata para llevar tu fe siempre contigo.",
+        "image": "/products/34.jpg",
+        "featured": true,
+        "products": [34, 32, 30, 31, 37, 22, 50, 61]
+    },
+    {
+        "name": "Colección Carmesí",
+        "slug": "crimson",
+        "description": "Pendientes en tonos rojos intensos que dan un toque de pasión a tu estilo.",
+        "image": "/products/56.jpg",
+        "featured": false,
+        "products": [56, 39, 54, 46, 59, 67, 42, 52]
+    },
+    {
+        "name": "Colección Estelar",
+        "slug": "stellar",
+        "description": "Piezas inspiradas en los astros y el brillo del cielo nocturno.",
+        "image": "/products/16.jpg",
+        "featured": false,
+        "products": [16, 8, 23, 15, 38, 48, 57, 62, 74, 75]
+    },
+    {
+        "name": "Colección Brisa Marina",
+        "slug": "sea-breeze",
+        "description": "Pulseras frescas y delicadas que evocan la calma del océano.",
+        "image": "/products/20.jpg",
+        "featured": false,
+        "products": [20, 73, 10, 33, 68, 71]
+    }
+]

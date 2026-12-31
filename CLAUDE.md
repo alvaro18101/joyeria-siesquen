@@ -17,16 +17,18 @@ Web catálogo de una joyería de Chancay y Huaral (Perú). Sitio estático, en e
 
 No hay tests, linter ni `astro check` configurados; `npm run build` no comprueba tipos.
 
+**No ejecutar `npm run build` con `npm run dev` abierto**: comparten la caché `node_modules/.vite` y las páginas de producto se quedan en blanco (`jsxDEV is not a function`). Se arregla reiniciando el servidor y vaciando la caché del navegador.
+
 ## Stack
 
 Astro 5 (salida estática), React 19 solo para partes interactivas, Tailwind CSS 4 mediante `@tailwindcss/vite` (sin `tailwind.config`) y `astro-icon` con iconos Lucide (`<Icon name="lucide:gem" />`). TypeScript en modo strict.
 
 ## Estructura
 
-- `src/pages/`: rutas en inglés (`/catalog`, `/catalog/[category]`, `/products/[id]`, `/contact`, `/collections`)
+- `src/pages/`: rutas en inglés (`/catalog`, `/catalog/[category]`, `/products/[id]`, `/collections`, `/collections/[collection]`, `/contact`)
 - `src/layouts/Layout.astro`: head, SEO, Header y Footer; acepta `title`, `description`, `image`, `url`
 - `src/components/cards/`: tarjetas; `sections/<página>/`: secciones; `sections/layout/`: Header y Footer; `pages/` e `icons/`: componentes React
-- `src/data/`: `products.json` y `categories.json`, la única fuente de datos
+- `src/data/`: `products.json`, `categories.json` y `collections.json`, la única fuente de datos
 - `src/styles/global.css`: fuente y colores del tema
 - `public/products/`: imágenes de productos que usa la web. Las de `src/assets/images/products/` son copias antiguas sin uso.
 
@@ -62,6 +64,15 @@ Astro 5 (salida estática), React 19 solo para partes interactivas, Tailwind CSS
 
 Añadirla a `categories.json` (`name` en español, `slug` en inglés) crea su página, pero hay que agregarla a mano en `src/pages/catalog/index.astro` y `src/components/sections/home/OurCategories.astro`.
 
+### Añadir una colección
+
+Basta con añadirla a `src/data/collections.json`: genera su página y su tarjeta en `/collections`.
+
+- `products`: lista de `id` de productos, en el orden en que se muestran. Un producto puede estar en varias colecciones.
+- `featured`: `true` la muestra en "Colecciones Destacadas"; `false`, en "Más colecciones".
+- `name` en español, `slug` en inglés, `image` es la portada.
+- El nombre no debe prometer materiales que las piezas no tienen (p. ej. oro rosa o esmeraldas).
+
 ## Estilo de código
 
 - Textos visibles en español; nombres de archivos, variables, props y slugs en inglés. Comentarios en español.
@@ -72,12 +83,11 @@ Añadirla a `categories.json` (`name` en español, `slug` en inglés) crea su p�
 - Usar los colores del tema: `gold-1`, `gold-2`, `pearl-1`, `pearl-2`, `light-gray`, `dark-gray`. Fuente: `font-heading` (Playfair Display).
 - Mobile first: base en una columna y luego `md:` / `lg:`. Patrón habitual: `grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8`.
 - Las tarjetas de producto (`ProductCard`, y `ProductCard2` sin categoría) reciben solo el `id` y buscan el producto en el JSON.
-- El código comentado (carrito, buscador, filtros, cantidad, enlaces a colecciones) son funciones aplazadas: no borrarlo sin preguntar.
+- El código comentado (carrito, buscador, filtros, cantidad) son funciones aplazadas: no borrarlo sin preguntar.
 
 ## Estado actual
 
 - **Carrito desactivado**: `CartButton` abre WhatsApp, aunque sigue guardando en `localStorage` (`productCart`). Los comentarios del archivo indican qué cambiar para reactivarlo.
-- **`/collections` es provisional**: textos de relleno, enlaces a un dominio ajeno e imágenes inexistentes (`2.jpeg`, `3.jpeg`). No está enlazada en el menú, pero sí se publica.
 - `Header.tsx` (con carrito y buscador) no se usa; el activo es `Header.astro`.
 
 ## Problemas conocidos (a fecha 2026-12-30)
